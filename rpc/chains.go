@@ -13,14 +13,14 @@ type Chain struct {
 
 // Chains are the built-in networks. Any other endpoint can be given with --rpc.
 var Chains = []Chain{
-	{"ethereum", 1, "ETH", []string{"https://ethereum-rpc.publicnode.com", "https://eth.llamarpc.com", "https://cloudflare-eth.com"}},
+	{"ethereum", 1, "ETH", []string{"https://ethereum-rpc.publicnode.com", "https://eth.drpc.org", "https://cloudflare-eth.com"}},
 	{"base", 8453, "ETH", []string{"https://base-rpc.publicnode.com", "https://mainnet.base.org"}},
 	{"arbitrum", 42161, "ETH", []string{"https://arbitrum-one-rpc.publicnode.com", "https://arb1.arbitrum.io/rpc"}},
 	{"optimism", 10, "ETH", []string{"https://optimism-rpc.publicnode.com", "https://mainnet.optimism.io"}},
-	{"polygon", 137, "POL", []string{"https://polygon-bor-rpc.publicnode.com", "https://polygon-rpc.com"}},
+	{"polygon", 137, "POL", []string{"https://polygon-bor-rpc.publicnode.com", "https://polygon.drpc.org"}},
 	{"bnb", 56, "BNB", []string{"https://bsc-rpc.publicnode.com", "https://bsc-dataseed.bnbchain.org"}},
 	{"gnosis", 100, "xDAI", []string{"https://gnosis-rpc.publicnode.com", "https://rpc.gnosischain.com"}},
-	{"sepolia", 11155111, "ETH", []string{"https://ethereum-sepolia-rpc.publicnode.com", "https://rpc.sepolia.org"}},
+	{"sepolia", 11155111, "ETH", []string{"https://ethereum-sepolia-rpc.publicnode.com", "https://sepolia.drpc.org"}},
 }
 
 // ByName finds a chain by name (case-insensitive) or chain id.
