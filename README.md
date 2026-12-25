@@ -23,6 +23,7 @@ that, and with a handful of addresses it identifies you. Wallets let you set a c
 
 ```
 export ETHMIX_NYM_SOCKS5=/path/to/nym-socks5-client    # official release binary
+chmod +x "$ETHMIX_NYM_SOCKS5"    # first check its sha256 against the release's hashes.json
 go install github.com/apeirs/ethmix/cmd/ethmix@latest
 ethmix nym setup
 ethmix serve &
